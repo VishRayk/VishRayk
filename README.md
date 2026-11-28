@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/VishRayk">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=620&lines=Full-stack+engineer+who+loves+hard+problems.;I+build+systems+that+don't+fall+over.;Wiring+LLMs+into+real+production+systems.;Go+%C2%B7+Java+%C2%B7+TypeScript+%C2%B7+Python;ICPC+Asia+West+Finalist+2026;Getting+into+open+source+%E2%86%92+say+hi!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=620&lines=Full-stack+engineer+who+loves+hard+problems.;I+build+systems+that+don't+fall+over.;Wiring+LLMs+into+real+production+systems.;Go+%C2%B7+Java+%C2%B7+TypeScript+%C2%B7+Python;ICPC+Asia+West+Finalist+2026" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,21 +18,21 @@
 
 ```yaml
 name:      Vishal Raykhere
-studying:  B.Tech CSE (AI & ML) @ IIIT Nagpur — class of 2027
+studying:  B.Tech CSE (AI & ML) @ IIIT Nagpur, class of 2027
 day_job:   Software engineering intern on a large-scale fintech platform
 into:      full-stack systems, LLM infra, agents & RAG, design systems
-currently: diving into open source — reading big codebases, sending small PRs
+currently: building Brandshake, sharpening my CP
 fun_fact:  I think in edge cases (thanks, competitive programming)
 ```
 
 ### 🛠️ What I've been working on
 
-- 🏦 **Large-scale fintech platform** — contributing across the stack, from UI to services, used by real merchants every day
-- 🎨 **Frontend** — **React + TypeScript** interfaces and reusable design-system components, built from Figma with AI-assisted design-to-code
-- ⚙️ **Backend** — **Java / Spring Boot** APIs and **NestJS** microservices, including AI integrations
-- 🤖 **LLM infrastructure** — provider-agnostic gateways with rate limiting, caching, retries and schema-validated outputs
-- 🧠 **Agents & RAG** — multi-agent orchestration with **LangGraph**, semantic search on **pgvector**
-- 🔐 **Doing it right** — JWT auth, CI pipelines, tests, containerized everything
+- 🏦 **Large-scale fintech platform**: contributing across the stack, from UI to services, used by real merchants every day
+- 🎨 **Frontend**: **React + TypeScript** interfaces and reusable design-system components, built from Figma with AI-assisted design-to-code
+- ⚙️ **Backend**: **Java / Spring Boot** APIs and **NestJS** microservices, including AI integrations
+- 🤖 **LLM infrastructure**: provider-agnostic gateways with rate limiting, caching, retries and schema-validated outputs
+- 🧠 **Agents & RAG**: multi-agent orchestration with **LangGraph**, semantic search on **pgvector**
+- 🔐 **Doing it right**: JWT auth, CI pipelines, tests, containerized everything
 
 ### 🚀 Featured projects
 
@@ -41,7 +41,7 @@ fun_fact:  I think in edge cases (thanks, competitive programming)
 <td width="50%" valign="top">
 
 #### 🤝 [Brandshake](https://github.com/VishRayk/brandshake)
-Workspace and network for creator–brand collaboration.
+Workspace and network for creator-brand collaboration.
 Go core API + FastAPI service running an LLM gateway, and an AI deal-terms extractor that is hardened against prompt injection.
 
 `Go` `FastAPI` `TypeScript` `Gemini` `GitHub Actions`
@@ -116,10 +116,5 @@ End-to-end pipeline turning multilingual parliament transcripts into a dataset, 
 </p>
 
 > Rank 1 at my institute in ICPC. 1000+ problems solved, and counting.
-
-### 🌱 Open source
-
-I'm starting to contribute to open source, mostly around **web tooling, backend infra, LLM tooling and developer tools**.
-If you maintain something in that space and have a `good first issue` lying around, I'd love to help out.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
