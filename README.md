@@ -1,8 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Vishal%20Raykhere&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=backend%20%C2%B7%20AI%20systems%20%C2%B7%20competitive%20programming&descSize=16&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Vishal%20Raykhere&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=full-stack%20%C2%B7%20AI%20systems%20%C2%B7%20competitive%20programming&descSize=16&descAlignY=58" width="100%" />
 
 <p align="center">
   <a href="https://github.com/VishRayk">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=620&lines=I+build+backends+that+don't+fall+over.;Wiring+LLMs+into+real+production+systems.;Go+%C2%B7+Java+%C2%B7+TypeScript+%C2%B7+Python;ICPC+Asia+West+Finalist+2026;Getting+into+open+source+%E2%86%92+say+hi!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=4FC3F7&center=true&vCenter=true&width=620&lines=Full-stack+engineer+who+loves+hard+problems.;I+build+systems+that+don't+fall+over.;Wiring+LLMs+into+real+production+systems.;Go+%C2%B7+Java+%C2%B7+TypeScript+%C2%B7+Python;ICPC+Asia+West+Finalist+2026;Getting+into+open+source+%E2%86%92+say+hi!" alt="Typing SVG" />
   </a>
 </p>
 
@@ -19,16 +19,17 @@
 ```yaml
 name:      Vishal Raykhere
 studying:  B.Tech CSE (AI & ML) @ IIIT Nagpur — class of 2027
-day_job:   Software engineering intern, building a workflow automation platform
-into:      distributed backends, LLM infra, agents & RAG, clean frontends
+day_job:   Software engineering intern on a large-scale fintech platform
+into:      full-stack systems, LLM infra, agents & RAG, design systems
 currently: diving into open source — reading big codebases, sending small PRs
 fun_fact:  I think in edge cases (thanks, competitive programming)
 ```
 
 ### 🛠️ What I've been working on
 
-- ⚙️ **Workflow automation at scale** — backend services in **Java / Spring Boot** and **NestJS** microservices, plus a plugin system for pluggable workflow actions, including AI integrations
-- 🎨 **Frontend & design systems** — reusable **React + TypeScript** components straight from Figma, using AI-assisted design-to-code workflows
+- 🏦 **Large-scale fintech platform** — contributing across the stack, from UI to services, used by real merchants every day
+- 🎨 **Frontend** — **React + TypeScript** interfaces and reusable design-system components, built from Figma with AI-assisted design-to-code
+- ⚙️ **Backend** — **Java / Spring Boot** APIs and **NestJS** microservices, including AI integrations
 - 🤖 **LLM infrastructure** — provider-agnostic gateways with rate limiting, caching, retries and schema-validated outputs
 - 🧠 **Agents & RAG** — multi-agent orchestration with **LangGraph**, semantic search on **pgvector**
 - 🔐 **Doing it right** — JWT auth, CI pipelines, tests, containerized everything
@@ -118,7 +119,7 @@ End-to-end pipeline turning multilingual parliament transcripts into a dataset, 
 
 ### 🌱 Open source
 
-I'm starting to contribute to open source, mostly around **backend tooling, LLM infra and developer tools**.
+I'm starting to contribute to open source, mostly around **web tooling, backend infra, LLM tooling and developer tools**.
 If you maintain something in that space and have a `good first issue` lying around, I'd love to help out.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" />
